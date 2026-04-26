@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1682413200000",
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "phone": "555-0100",
+    "course": "Summer AI Bootcamp '26",
+    "status": "Pending",
+    "date": "2026-04-24T10:00:00.000Z"
+  },
+  {
+    "id": "1682413200001",
+    "name": "John Smith",
+    "email": "john@example.com",
+    "phone": "555-0101",
+    "course": "Summer Robotics & IoT Bootcamp '26",
+    "status": "Reviewed",
+    "date": "2026-04-25T11:30:00.000Z"
+  },
+  {
+    "name": "Antony Robinson",
+    "email": "kingantonyrobinson@gmail.com",
+    "phone": "08526263458",
+    "course": "Summer AI Bootcamp '26",
+    "status": "Pending",
+    "id": "1777121794379",
+    "date": "2026-04-25T12:56:34.379Z"
+  },
+  {
+    "type": "internship",
+    "name": "Antony Robinson",
+    "email": "kingantonyrobinson@gmail.com",
+    "phone": "08526263458",
+    "educationLevel": "PG",
+    "department": "CSE",
+    "internshipDomain": "Robotics and IoT",
+    "status": "Pending",
+    "id": "1777124764752",
+    "date": "2026-04-25T13:46:04.752Z"
+  },
+  {
+    "type": "course",
+    "name": "Test User",
+    "email": "test@example.com",
+    "phone": "1234567890",
+    "dob": "2011-01-01",
+    "studying": "College",
+    "leadDetails": "Learn AI skills for my future career.",
+    "course": "Summer AI Bootcamp '26",
+    "status": "Applied",
+    "id": "1777139471303",
+    "date": "2026-04-25T17:51:11.303Z"
+  },
+  {
+    "type": "course",
+    "name": "aaaa",
+    "email": "aa@g.com",
+    "phone": "1234567890",
+    "dob": "2010-02-02",
+    "studying": "1",
+    "leadDetails": "wwww",
+    "course": "Summer AI Bootcamp '26",
+    "status": "Applied",
+    "id": "1777140946205",
+    "date": "2026-04-25T18:15:46.205Z"
+  },
+  {
+    "type": "course",
+    "name": "aa",
+    "email": "aaaaa@g.com",
+    "phone": "1234567890",
+    "dob": "1111-01-11",
+    "studying": "1111",
+    "leadDetails": "111",
+    "course": "Summer Robotics & IoT Bootcamp '26",
+    "status": "Applied",
+    "id": "1777141217170",
+    "date": "2026-04-25T18:20:17.170Z"
+  }
+]
